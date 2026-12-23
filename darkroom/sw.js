@@ -1,4 +1,4 @@
-const CACHE = 'darkroom-v2';
+const CACHE = 'darkroom-v3';
 const SHELL = ['./', 'styles.css', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', (e) => {

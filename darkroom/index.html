@@ -32,7 +32,7 @@
 
   <form id="form">
     <label for="prompt">Describe the image</label>
-    <textarea id="prompt" rows="4" maxlength="4000" placeholder="A female wrestler in teal and gold gear, hands on hips, in a packed arena"></textarea>
+    <textarea id="prompt" rows="4" maxlength="1500" placeholder="A female wrestler in teal and gold gear, hands on hips, in a packed arena"></textarea>
 
     <fieldset>
       <legend>Look</legend>
@@ -45,7 +45,7 @@
     <label for="model">Model</label>
     <select id="model"></select>
     <details>
-      <summary>Shorter wait (optional)</summary>
+      <summary>Shorter wait for queued models (optional)</summary>
       <p>No key is needed. A free key from <a href="https://aihorde.net/register" target="_blank" rel="noopener">aihorde.net</a> gets you a better place in line. It is kept on this device only.</p>
       <label for="apikey">AI Horde key</label>
       <input id="apikey" type="password" autocomplete="off">
@@ -57,7 +57,7 @@
     <h2>Saved on this device</h2>
     <div id="gallery"></div>
   </section>
-  <footer>Images are made free by volunteers on <a href="https://aihorde.net" target="_blank" rel="noopener">AI Horde</a>. They can see your prompt, so leave out private details.</footer>
+  <footer>Quick images come from <a href="https://pollinations.ai" target="_blank" rel="noopener">Pollinations</a>, the rest from volunteers on <a href="https://aihorde.net" target="_blank" rel="noopener">AI Horde</a>. They can see your prompt, so leave out private details.</footer>
 </main>
 <dialog id="viewer">
   <img id="viewerImg" alt="">
