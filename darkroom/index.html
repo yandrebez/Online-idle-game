@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Darkroom</title>
+<meta name="description" content="Type a description, get an image.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#17191c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Darkroom">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>Darkroom</h1>
+</header>
+<main>
+  <section id="stage" aria-live="polite">
+    <p id="empty">Your image will develop here.</p>
+    <img id="result" alt="" hidden>
+    <div id="busy" hidden><span class="bar"></span><span id="busyText">Developing…</span><button id="cancel" type="button">Cancel</button></div>
+  </section>
+  <div id="actions" hidden>
+    <button id="again" type="button">New version</button>
+    <button id="save" type="button">Save or share</button>
+  </div>
+  <p id="message" role="alert"></p>
+
+  <form id="form">
+    <label for="prompt">Describe the image</label>
+    <textarea id="prompt" rows="4" maxlength="4000" placeholder="A female wrestler in teal and gold gear, hands on hips, in a packed arena"></textarea>
+
+    <fieldset>
+      <legend>Look</legend>
+      <div class="options" id="looks"></div>
+    </fieldset>
+    <fieldset>
+      <legend>Shape</legend>
+      <div class="options" id="shapes"></div>
+    </fieldset>
+    <label for="model">Model</label>
+    <select id="model"></select>
+    <details>
+      <summary>Shorter wait (optional)</summary>
+      <p>No key is needed. A free key from <a href="https://aihorde.net/register" target="_blank" rel="noopener">aihorde.net</a> gets you a better place in line. It is kept on this device only.</p>
+      <label for="apikey">AI Horde key</label>
+      <input id="apikey" type="password" autocomplete="off">
+    </details>
+    <button id="generate" class="primary" type="submit">Generate</button>
+  </form>
+
+  <section id="gallerySection" hidden>
+    <h2>Saved on this device</h2>
+    <div id="gallery"></div>
+  </section>
+  <footer>Images are made free by volunteers on <a href="https://aihorde.net" target="_blank" rel="noopener">AI Horde</a>. They can see your prompt, so leave out private details.</footer>
+</main>
+<dialog id="viewer">
+  <img id="viewerImg" alt="">
+  <p id="viewerPrompt"></p>
+  <div class="row">
+    <button id="viewerReuse" type="button">Use prompt</button>
+    <button id="viewerSave" type="button">Save or share</button>
+    <button id="viewerDelete" type="button">Delete</button>
+    <button id="viewerClose" type="button">Close</button>
+  </div>
+</dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
